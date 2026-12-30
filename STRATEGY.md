@@ -93,3 +93,5 @@ single line with no LF.
 
 No fixes were needed after validation; the shipped `main.ts` is
 the first version written.
+
+Validated locally before submission.
